@@ -1,5 +1,6 @@
 {
   "name": "hono-cloudflare-pages-stack",
+  "author": "Kuldeep <hey@kuldeep.tech> (https://kuldeep.tech)",
   "private": true,
   "version": "0.0.0",
   "type": "module",
